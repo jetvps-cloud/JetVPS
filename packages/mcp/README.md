@@ -41,4 +41,4 @@ Destructive actions (reinstall, force stop) require `confirm: true`. Card and SB
 
 How it works: this package is a thin stdio ↔ HTTPS bridge to `https://api.jetvps.cloud/v1/mcp`; the tools run on our side with your key's permissions. `JETVPS_MCP_URL` overrides the endpoint.
 
-Docs: https://jetvps.cloud/developers/ · Source: https://github.com/jetvpscloud/jetvps · MIT
+Docs: https://jetvps.cloud/developers/ · Source: https://github.com/jetvps-cloud/jetvps · MIT

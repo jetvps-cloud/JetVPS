@@ -26,4 +26,4 @@ Install globally with `npm i -g jetvps` (or `pip install jetvps` — the Python 
 `<ref>` is the server's public id, label, hostname, IP or uuid. Add `--json` for scripts, `--yes` to skip confirmations.
 The key is read from `--api-key`, `JETVPS_API_KEY` or `~/.config/jetvps/config.json` (saved by `jetvps login`, mode 600).
 
-Docs: https://jetvps.cloud/developers/ · Source: https://github.com/jetvpscloud/jetvps · MIT
+Docs: https://jetvps.cloud/developers/ · Source: https://github.com/jetvps-cloud/jetvps · MIT

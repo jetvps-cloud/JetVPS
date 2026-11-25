@@ -28,8 +28,8 @@ dependencies = []
 [project.urls]
 Homepage = "https://jetvps.cloud"
 Documentation = "https://jetvps.cloud/developers/"
-Source = "https://github.com/jetvpscloud/jetvps"
-Issues = "https://github.com/jetvpscloud/jetvps/issues"
+Source = "https://github.com/jetvps-cloud/jetvps"
+Issues = "https://github.com/jetvps-cloud/jetvps/issues"
 
 [project.scripts]
 jetvps = "jetvps.cli:main"

@@ -36,4 +36,4 @@ jetvps servers
 jetvps reboot web-01
 ```
 
-Docs: https://jetvps.cloud/developers/ · Source: https://github.com/jetvpscloud/jetvps · MIT
+Docs: https://jetvps.cloud/developers/ · Source: https://github.com/jetvps-cloud/jetvps · MIT

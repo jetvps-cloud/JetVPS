@@ -4,7 +4,7 @@
   "title": "JetVPS",
   "description": "Order and manage VPS in Germany: plans and prices, orders paid from the balance, servers, power, renewals, support.",
   "websiteUrl": "https://jetvps.cloud/developers/",
-  "repository": { "url": "https://github.com/jetvpscloud/jetvps", "source": "github", "subfolder": "packages/mcp" },
+  "repository": { "url": "https://github.com/jetvps-cloud/jetvps", "source": "github", "subfolder": "packages/mcp" },
   "version": "0.1.0",
   "packages": [
     {

@@ -1,6 +1,6 @@
 # @jetvps/sdk
 
-Official TypeScript/JavaScript client for the [JetVPS](https://jetvps.cloud) API — VPS and dedicated servers in Germany. Types are generated from the public [OpenAPI schema](https://github.com/jetvpscloud/jetvps/blob/main/spec/openapi.json), so every response is typed. No dependencies; Node 18+, Bun, Deno and browsers.
+Official TypeScript/JavaScript client for the [JetVPS](https://jetvps.cloud) API — VPS and dedicated servers in Germany. Types are generated from the public [OpenAPI schema](https://github.com/jetvps-cloud/jetvps/blob/main/spec/openapi.json), so every response is typed. No dependencies; Node 18+, Bun, Deno and browsers.
 
 ```bash
 npm install @jetvps/sdk
@@ -36,4 +36,4 @@ Any endpoint of the schema is available through the typed `jv.request(method, pa
 Options: `apiKey`, `baseUrl` (default `https://api.jetvps.cloud`), `locale` (`"ru"` | `"en"`), `timeoutMs`, `fetch`.
 Requests with `429 Retry-After` are retried; orders and payments get an `Idempotency-Key` automatically.
 
-Docs: https://jetvps.cloud/developers/ · Source: https://github.com/jetvpscloud/jetvps · MIT
+Docs: https://jetvps.cloud/developers/ · Source: https://github.com/jetvps-cloud/jetvps · MIT

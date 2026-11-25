@@ -8,7 +8,9 @@
  *
  *   JETVPS_API_KEY=jv_live_… npx -y @jetvps/mcp
  */
+import { realpathSync } from "node:fs"
 import { createInterface } from "node:readline"
+import { fileURLToPath } from "node:url"
 
 const VERSION = "0.1.0"
 export const DEFAULT_URL = "https://api.jetvps.cloud/v1/mcp"
@@ -76,7 +78,14 @@ export function run(opts: BridgeOptions = {}): void {
   })
 }
 
-const self = process.argv[1] && import.meta.url.endsWith(process.argv[1].split("/").pop() ?? "\0")
+// run when executed directly or through the npm bin link (node_modules/.bin/…), not when imported by tests
+const self = (() => {
+  try {
+    return !!process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))
+  } catch {
+    return false
+  }
+})()
 if (self || process.env.JETVPS_MCP_RUN === "1") {
   if (process.argv.includes("--version")) process.stdout.write(VERSION + "\n")
   else run()

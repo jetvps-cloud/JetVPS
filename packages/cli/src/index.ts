@@ -7,10 +7,11 @@
  *   npx jetvps servers
  *   npx jetvps reboot web-01
  */
-import { chmodSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs"
+import { chmodSync, existsSync, mkdirSync, readFileSync, realpathSync, rmSync, writeFileSync } from "node:fs"
 import { homedir } from "node:os"
 import { join } from "node:path"
 import { createInterface } from "node:readline/promises"
+import { fileURLToPath } from "node:url"
 import { JetVPS, JetVPSError, type Schemas } from "@jetvps/sdk"
 
 const VERSION = "0.1.0"
@@ -335,6 +336,12 @@ export async function main(argv = process.argv.slice(2)): Promise<number> {
   }
 }
 
-// run when executed (not when imported by tests)
-const self = process.argv[1] && import.meta.url.endsWith(process.argv[1].split("/").pop() ?? "\0")
+// run when executed directly or through the npm bin link (node_modules/.bin/…), not when imported by tests
+const self = (() => {
+  try {
+    return !!process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))
+  } catch {
+    return false
+  }
+})()
 if (self || process.env.JETVPS_CLI_RUN === "1") main().then((code) => process.exit(code))

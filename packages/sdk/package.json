@@ -5,15 +5,46 @@
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
-  "files": ["dist", "README.md"],
-  "scripts": { "build": "tsc -p tsconfig.json && cp src/schema.d.ts dist/schema.d.ts" },
-  "keywords": ["jetvps", "vps", "hosting", "cloud", "api", "sdk", "server", "openapi"],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && cp src/schema.d.ts dist/schema.d.ts"
+  },
+  "keywords": [
+    "jetvps",
+    "vps",
+    "hosting",
+    "cloud",
+    "api",
+    "sdk",
+    "server",
+    "openapi"
+  ],
   "homepage": "https://jetvps.cloud/developers/",
-  "repository": { "type": "git", "url": "git+https://github.com/jetvps-cloud/jetvps.git", "directory": "packages/sdk" },
-  "bugs": { "url": "https://github.com/jetvps-cloud/jetvps/issues", "email": "support@jetvps.cloud" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jetvps-cloud/jetvps.git",
+    "directory": "packages/sdk"
+  },
+  "bugs": {
+    "url": "https://github.com/jetvps-cloud/jetvps/issues",
+    "email": "support@jetvps.cloud"
+  },
   "author": "JetVPS <support@jetvps.cloud> (https://jetvps.cloud)",
   "license": "MIT",
-  "engines": { "node": ">=18.17" },
-  "publishConfig": { "access": "public", "provenance": true }
+  "engines": {
+    "node": ">=18.17"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
 }

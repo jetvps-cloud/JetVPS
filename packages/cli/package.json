@@ -3,16 +3,45 @@
   "version": "0.1.0",
   "description": "JetVPS command line: order VPS, list servers, start/stop/reboot, renew and check the balance from your terminal (npx jetvps)",
   "type": "module",
-  "bin": { "jetvps": "./dist/index.js" },
-  "files": ["dist", "README.md"],
-  "scripts": { "build": "tsc -p tsconfig.json && chmod +x dist/index.js" },
-  "dependencies": { "@jetvps/sdk": "^0.1.0" },
-  "keywords": ["jetvps", "vps", "cli", "hosting", "cloud", "server", "devops"],
+  "bin": {
+    "jetvps": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/index.js"
+  },
+  "dependencies": {
+    "@jetvps/sdk": "^0.1.0"
+  },
+  "keywords": [
+    "jetvps",
+    "vps",
+    "cli",
+    "hosting",
+    "cloud",
+    "server",
+    "devops"
+  ],
   "homepage": "https://jetvps.cloud/developers/",
-  "repository": { "type": "git", "url": "git+https://github.com/jetvps-cloud/jetvps.git", "directory": "packages/cli" },
-  "bugs": { "url": "https://github.com/jetvps-cloud/jetvps/issues", "email": "support@jetvps.cloud" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jetvps-cloud/jetvps.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/jetvps-cloud/jetvps/issues",
+    "email": "support@jetvps.cloud"
+  },
   "author": "JetVPS <support@jetvps.cloud> (https://jetvps.cloud)",
   "license": "MIT",
-  "engines": { "node": ">=18.17" },
-  "publishConfig": { "access": "public", "provenance": true }
+  "engines": {
+    "node": ">=18.17"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
 }

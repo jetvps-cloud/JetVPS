@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "cloud.jetvps/jetvps",
+  "title": "JetVPS",
+  "description": "Order and manage VPS in Germany: plans and prices, orders paid from the balance, servers, power, renewals, support.",
+  "websiteUrl": "https://jetvps.cloud/developers/",
+  "repository": { "url": "https://github.com/jetvpscloud/jetvps", "source": "github", "subfolder": "packages/mcp" },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@jetvps/mcp",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        { "name": "JETVPS_API_KEY", "description": "JetVPS API key (cabinet → Settings → API keys)", "isRequired": true, "isSecret": true, "format": "string" }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.jetvps.cloud/v1/mcp",
+      "headers": [
+        { "name": "Authorization", "description": "Bearer jv_live_… — JetVPS API key", "isRequired": true, "isSecret": true }
+      ]
+    }
+  ]
+}

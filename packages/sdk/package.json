@@ -1,0 +1,19 @@
+{
+  "name": "@jetvps/sdk",
+  "version": "0.1.0",
+  "description": "Official TypeScript/JavaScript SDK for the JetVPS API — VPS and dedicated servers in Germany: plans, orders, servers, balance, tickets",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md"],
+  "scripts": { "build": "tsc -p tsconfig.json && cp src/schema.d.ts dist/schema.d.ts" },
+  "keywords": ["jetvps", "vps", "hosting", "cloud", "api", "sdk", "server", "openapi"],
+  "homepage": "https://jetvps.cloud/developers/",
+  "repository": { "type": "git", "url": "git+https://github.com/jetvpscloud/jetvps.git", "directory": "packages/sdk" },
+  "bugs": { "url": "https://github.com/jetvpscloud/jetvps/issues", "email": "support@jetvps.cloud" },
+  "author": "JetVPS <support@jetvps.cloud> (https://jetvps.cloud)",
+  "license": "MIT",
+  "engines": { "node": ">=18.17" },
+  "publishConfig": { "access": "public", "provenance": true }
+}

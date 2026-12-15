@@ -7,9 +7,13 @@ Official open-source tools for [JetVPS](https://jetvps.cloud) — VPS and dedica
 | [`jetvps`](packages/cli) (npm) | `npx jetvps plans` | Command line: plans, orders, servers, power, renewals, balance |
 | [`@jetvps/sdk`](packages/sdk) (npm) | `npm i @jetvps/sdk` | Typed TypeScript/JavaScript client generated from our OpenAPI schema |
 | [`@jetvps/mcp`](packages/mcp) (npm) | `npx -y @jetvps/mcp` | MCP server: let Claude, Cursor and other AI agents order and manage servers |
-| [`jetvps`](python) (PyPI) | `pip install jetvps` | Python SDK + the same `jetvps` command |
+| [`jetvps`](python) (from source) | `python -m pip install ./python` | Python SDK + the same `jetvps` command |
 
 All of them talk to the public API at `https://api.jetvps.cloud` ([OpenAPI](spec/openapi.json), [docs](https://jetvps.cloud/developers/)).
+
+## Compare plans
+
+[Runnable JavaScript example and MCP prompts in English and Russian](examples/README.md) · [VPS calculator](https://jetvps.cloud/tools/vps-calculator/) · [Public API](https://jetvps.cloud/developers/)
 
 ## Quick start
 

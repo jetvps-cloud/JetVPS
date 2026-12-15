@@ -2,8 +2,10 @@
 
 Official Python client for the [JetVPS](https://jetvps.cloud) API — VPS and dedicated servers in Germany (Frankfurt, Cologne), billed in roubles. No dependencies (stdlib only), Python 3.9+.
 
+Install from the repository root in a virtual environment.
+
 ```bash
-pip install jetvps
+python -m pip install ./python
 ```
 
 ```python

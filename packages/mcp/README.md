@@ -29,6 +29,8 @@ Clients that support remote MCP servers can connect directly, without this packa
 claude mcp add --transport http jetvps https://api.jetvps.cloud/v1/mcp --header "Authorization: Bearer $JETVPS_API_KEY"
 ```
 
+[Try a read-only plan comparison in English or Russian](../../examples/README.md)
+
 ## Tools
 
 | Tool | |
